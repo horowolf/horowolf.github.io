@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Seat-back sheet, black and white, Letter</title>
+<!-- Black-and-white Letter sheet for a home laser printer, hung from the front passenger
+     headrest: the top band is left blank for two punched holes the headrest posts go through.
+     Rebuild with print/build-card.sh. Pure black on white only, no greys, so nothing prints dotted. -->
+<style>
+  @page { size: letter; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fff; color: #000; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; }
+  .sheet { width: 8.5in; height: 11in; overflow: hidden; position: relative; }
+  /* Blank band for the headrest-post holes. */
+  .hole-zone { height: 2.2in; }
+  .content {
+    padding: 0 .7in;
+    text-align: center;
+  }
+  .hi { font-size: 20pt; font-weight: 700; margin: 0; }
+  h1 { font-size: 50pt; line-height: .98; font-weight: 900; letter-spacing: -.02em; margin: .08in 0 .1in; }
+  .sub { font-size: 17pt; margin: 0; line-height: 1.3; }
+  .qr {
+    display: inline-block;
+    margin: .2in 0 .12in;
+    padding: .15in;
+    border: 4pt solid #000;
+    border-radius: .2in;
+  }
+  .qr img { image-rendering: pixelated; display: block; width: 2.9in; height: 2.9in; }
+  .scan { font-size: 26pt; font-weight: 900; margin: 0; line-height: 1.15; }
+  .scan2 { font-size: 18pt; font-weight: 700; margin: .06in 0 0; }
+  .url { font-size: 15pt; margin: .1in 0 0; font-family: ui-monospace, Menlo, monospace; }
+  .nails {
+    position: absolute; left: .7in; right: .7in; bottom: .4in;
+    border-top: 2pt solid #000;
+    padding-top: .12in;
+    font-size: 14pt; text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="hole-zone"></div>
+    <div class="content">
+      <p class="hi">Hi, I'm Eric — your driver.</p>
+      <h1>Your driver<br>builds apps.</h1>
+      <p class="sub">iPhone apps · games · websites for small businesses<br>5+ years as a software engineer</p>
+      <div class="qr"><img src="qr.png" alt="QR code to horowolf.github.io"></div>
+      <p class="scan">Scan to see my work</p>
+      <p class="scan2">— or hire me to build your website</p>
+      <p class="url">horowolf.github.io</p>
+    </div>
+    <div class="nails"><b>Need nails?</b> My wife's studio books online at <b>harpsealnails.com</b></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Eric Chen — Apps, games &amp; websites</title>
+  <meta name="description" content="Software engineer in North Texas. iOS apps, browser games, macOS software and booking websites for small businesses.">
+  <meta name="theme-color" content="#f6f2ea">
+  <meta property="og:title" content="Eric Chen — Apps, games & websites">
+  <meta property="og:description" content="Software engineer. I build iOS apps, games and websites for small businesses.">
+  <meta property="og:image" content="img/gulumo-main.jpg">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="wave">👋 Hi from the driver's seat</p>
+    <h1>I'm Eric.<br>I build apps, games<br>and websites.</h1>
+    <p class="lede">
+      Software engineer with 5+ years on Rakuten Pay, an iOS payment app used by millions in Japan.
+      Now based in North Texas, building my own products — and websites for small businesses.
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="#contact">Get a website</a>
+      <a class="btn" href="#work">See my work</a>
+    </div>
+    <ul class="facts">
+      <li><strong>5+ yrs</strong><span>iOS at Rakuten</span></li>
+      <li><strong>3</strong><span>apps shipped in 2026</span></li>
+      <li><strong>EN · 中 · 日</strong><span>I speak all three</span></li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="featured" aria-labelledby="salon-title">
+      <p class="eyebrow">Family business</p>
+      <h2 id="salon-title">Harp Seal Nails</h2>
+      <p>
+        My wife's nail studio. Book a manicure online in English, 中文 or 日本語 —
+        I built the booking site, too.
+      </p>
+      <a class="btn primary" href="https://harpsealnails.com" rel="noopener">Book an appointment →</a>
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Things I've built</h2>
+
+      <article class="card">
+        <div class="shot shot-phone">
+          <img src="img/gulumo-main.jpg" alt="Gulumo app: a green slime pet with Feed, Sleep, Play and Clean buttons" loading="lazy" width="414" height="900">
+        </div>
+        <div class="body">
+          <div class="title-row">
+            <img class="icon" src="img/gulumo-icon.png" alt="" width="48" height="48">
+            <div>
+              <h3>Gulumo</h3>
+              <p class="kind">iOS app · on the App Store</p>
+            </div>
+          </div>
+          <p>A virtual pet tied to your real routine: when your meal alarm rings, it gets hungry. Built to help adults keep regular eating and sleeping habits.</p>
+          <ul class="points">
+            <li>Home-screen &amp; lock-screen widgets, Live Activities, iCloud sync</li>
+            <li>Meet nearby friends' pets over Bluetooth</li>
+            <li>670+ unit tests on the pet logic · English, 中文, 日本語</li>
+          </ul>
+          <p class="tags">Swift · SwiftUI · WidgetKit · CloudKit · StoreKit 2</p>
+          <a class="btn" href="https://apps.apple.com/us/app/gulumo/id6815591529" rel="noopener">Free on the App Store →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot">
+          <img src="img/rts-game.jpg" alt="Medieval RTS: two AI armies fighting over the middle of the map" loading="lazy" width="1200" height="750">
+        </div>
+        <div class="body">
+          <h3>Medieval RTS</h3>
+          <p class="kind">Strategy game · plays in your phone's browser</p>
+          <p>A real-time strategy game that rewards thinking, not clicking fast. You give orders and rules; your army carries them out.</p>
+          <ul class="points">
+            <li>An AI opponent that has to scout — it never sees through the fog</li>
+            <li>Fully deterministic: same seed, same game, every time</li>
+            <li>One HTML file, no dependencies, 900+ automated test checks</li>
+          </ul>
+          <p class="tags">JavaScript · HTML5 Canvas · Game AI</p>
+          <a class="btn" href="https://horowolf.github.io/medieval-rts-web/" rel="noopener">Play it now →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot shot-icon">
+          <img src="img/mplayerx-icon.png" alt="MPlayerX app icon" loading="lazy" width="256" height="256">
+        </div>
+        <div class="body">
+          <h3>MPlayerX 2.1</h3>
+          <p class="kind">macOS video player · open source</p>
+          <p>A popular Mac video player abandoned in 2011. I brought it back to life on Apple Silicon and released a new version.</p>
+          <ul class="points">
+            <li>Moved the code from Objective-C to Swift</li>
+            <li>Rebuilt settings in SwiftUI · menus in 13 languages</li>
+            <li>Signed release with a published checksum</li>
+          </ul>
+          <p class="tags">Swift · AppKit · SwiftUI · C build tooling</p>
+          <a class="btn" href="https://github.com/horowolf/MPlayerX" rel="noopener">View on GitHub →</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="shot shot-salon" aria-hidden="true">
+          <div class="mock">
+            <span class="mock-bar"></span>
+            <span class="mock-line w60"></span>
+            <span class="mock-line w40"></span>
+            <span class="mock-slots"><i></i><i></i><i class="on"></i><i></i></span>
+            <span class="mock-btn">Book</span>
+          </div>
+        </div>
+        <div class="body">
+          <h3>Salon booking website</h3>
+          <p class="kind">Web app · live for Harp Seal Nails</p>
+          <p>A nail salon's own website with online booking and a staff back office — no platform, no commission on new clients.</p>
+          <ul class="points">
+            <li>Only truly open time slots can be booked</li>
+            <li>Automatic emails, no-show tracking, payment records</li>
+            <li>Owners edit services, prices, staff and hours themselves</li>
+          </ul>
+          <p class="tags">Next.js · TypeScript · Django · PostgreSQL</p>
+          <a class="btn" href="https://harpsealnails.com" rel="noopener">See it live →</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="offer" aria-labelledby="offer-title">
+      <h2 id="offer-title">How I can help</h2>
+      <div class="offer-grid">
+        <div class="offer-item">
+          <span class="emoji" aria-hidden="true">💅</span>
+          <h3>A website for your business</h3>
+          <p>Salons, studios, small shops. Your own brand, online booking, and pages in the languages your customers speak. You own the site and your data.</p>
+        </div>
+        <div class="offer-item">
+          <span class="emoji" aria-hidden="true">📱</span>
+          <h3>App &amp; software work</h3>
+          <p>iOS apps, web apps and tools. I write clear requirements, direct AI coding agents, and test until the result is proven, not just plausible.</p>
+        </div>
+        <div class="offer-item">
+          <span class="emoji" aria-hidden="true">💼</span>
+          <h3>Hiring?</h3>
+          <p>Open to software engineering roles — iOS, web, or AI-assisted development. Remote preferred, open to hybrid or on-site in DFW.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let's talk</h2>
+      <p>Tell me what you need. I drive at night and sleep during the day, so email or the form below works best — I'll reply by email or text, usually by the next afternoon. Please no calls.</p>
+
+      <div class="contact-links">
+        <!-- The address is put together in contact.js so simple scrapers do not pick it up. -->
+        <a class="btn primary js-email" href="#contact" data-user="eric" data-domain="harpsealnails.com">✉️ Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/yu-ting-chen-e" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/horowolf" rel="noopener">GitHub</a>
+      </div>
+
+      <form id="contact-form" class="form" novalidate>
+        <label>
+          <span>What's this about?</span>
+          <select name="topic">
+            <option>A website for my business</option>
+            <option>A job opportunity</option>
+            <option>App or software project</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label>
+          <span>Your name</span>
+          <input name="name" autocomplete="name" required>
+        </label>
+        <label>
+          <span>Your email or mobile number (I text, never call)</span>
+          <input name="reply" autocomplete="email" required>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <!-- Honeypot: people never see or fill this; bots that fill it are dropped by Web3Forms. -->
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn primary" type="submit">Send</button>
+        <p class="form-note">Your message goes straight to my inbox. It is not shown anywhere on this site.</p>
+        <p class="form-error" role="alert" hidden>Please fill in all fields.</p>
+        <p class="form-ok" role="status" hidden>Thanks! Your message is on its way. I'll get back to you soon.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Eric Chen · Fairview, TX</p>
+    <p class="small">Thanks for riding with me. 🚗</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>
