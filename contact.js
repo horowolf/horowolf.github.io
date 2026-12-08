@@ -4,7 +4,7 @@
 // (Web3Forms only ever delivers to that one inbox). With no key set, the form falls back to
 // opening the visitor's own email app.
 (function () {
-  var WEB3FORMS_KEY = '';
+  var WEB3FORMS_KEY = 'f44d553a-7b02-4bf9-8b2e-ce0dbedfa90e';
 
   var emailLink = document.querySelector('.js-email');
   var address = '';
